@@ -46,13 +46,13 @@ This dashboard highlights how Blinkit can leverage **data-driven insights** to i
 ---
 
 ## 📷 Dashboard Preview  
-![Blinkit Sales Dashboard](./Screenshot.png)  
+![Blinkit Sales Dashboard](.https://github.com/Perapoguvijay/blinkit-dashboard/blob/main/Blinkit%20sales.png)  
 
 ---
 
 ## 📬 Contact  
 💼 Open to **Data Analyst / Business Intelligence opportunities**  
-🔗 Connect with me on [LinkedIn](https://www.linkedin.com/)  
+🔗 Connect with me on [LinkedIn]()  
 
 ---
 
