@@ -1,0 +1,251 @@
+OrderID,Product,City,Sales,DeliveryTime_days
+ORD1000,Tea,East Katherineshire,265.63,6
+ORD1001,Snacks,Gregorymouth,1120.54,20
+ORD1002,Coffee,Curtismouth,627.3,19
+ORD1003,Salt,Robertfurt,1937.29,5
+ORD1004,Tea,Stephenborough,168.8,25
+ORD1005,Juice,New Leahview,331.59,45
+ORD1006,Butter,Mccannberg,289.42,13
+ORD1007,Tea,Dannyport,1646.15,2
+ORD1008,Vegetables,Jamesville,961.25,13
+ORD1009,Oil,Lake Victoriashire,1853.81,6
+ORD1010,Eggs,Tonyfurt,151.38,5
+ORD1011,Tea,Justinmouth,1130.95,45
+ORD1012,Salt,New Andrew,938.83,2
+ORD1013,Soap,Wongberg,869.03,34
+ORD1014,Fruits,Jamesmouth,970,25
+ORD1015,Tea,Ortegashire,1720.71,8
+ORD1016,Rice,New Sharonside,1944.97,10
+ORD1017,Rice,East Melissa,1270.47,11
+ORD1018,Pulses,New Vicki,463.44,4
+ORD1019,Juice,Johnsonmouth,773.58,4
+ORD1020,Bread,Rachelville,1846.84,16
+ORD1021,Fruits,Knightport,711.25,18
+ORD1022,Butter,Rebeccamouth,413.27,6
+ORD1023,Bread,East Christopher,1961.73,6
+ORD1024,Shampoo,Rochashire,1022.38,1
+ORD1025,Wheat Flour,Wiseburgh,556.49,37
+ORD1026,Bread,Houstonberg,1266.95,38
+ORD1027,Milk,North Norma,554.86,3
+ORD1028,Wheat Flour,West Alexismouth,1243.07,1
+ORD1029,Bread,South Jamieland,1069.3,29
+ORD1030,Oil,Juanport,1176.29,6
+ORD1031,Soap,South Sharonhaven,530.5,5
+ORD1032,Vegetables,North Nicole,1255.17,5
+ORD1033,Rice,West Carl,1389.87,43
+ORD1034,Vegetables,Mooreshire,889.08,4
+ORD1035,Sugar,West Teresaton,266.33,50
+ORD1036,Oil,Parkmouth,312.88,4
+ORD1037,Soap,Campbellport,956.26,7
+ORD1038,Juice,Schwartzport,609.64,41
+ORD1039,Sugar,Marksland,56.94,20
+ORD1040,Biscuits,Curtisside,782.7,11
+ORD1041,Pulses,Port Wendyfort,1738.85,9
+ORD1042,Biscuits,Tuckerberg,1188.16,33
+ORD1043,Tea,Danielport,1455.88,23
+ORD1044,Fruits,Larryview,979.53,19
+ORD1045,Soap,Sarahchester,1560.49,22
+ORD1046,Ice Cream,Martinside,1483.2,5
+ORD1047,Eggs,Powellview,1474.07,6
+ORD1048,Rice,East Sandra,1291.58,5
+ORD1049,Soap,Kristinemouth,1870.61,1
+ORD1050,Coffee,East Jason,508.83,33
+ORD1051,Rice,West Richard,1753.73,3
+ORD1052,Shampoo,Kelseyland,1733.68,12
+ORD1053,Pulses,Andrewsberg,800.1,1
+ORD1054,Ice Cream,Brandonland,686.72,6
+ORD1055,Pulses,Veronicaborough,715.13,22
+ORD1056,Shampoo,East Dakota,926.77,4
+ORD1057,Butter,Port Lesliefurt,1009.6,1
+ORD1058,Eggs,Briannaside,1547.61,43
+ORD1059,Oil,West Samantha,290.26,5
+ORD1060,Biscuits,West Christopherview,1106.83,11
+ORD1061,Fruits,Powellmouth,202.79,5
+ORD1062,Rice,East Adamstad,471.4,1
+ORD1063,Milk,East Jill,1297.46,23
+ORD1064,Vegetables,Norrismouth,154.26,4
+ORD1065,Rice,Rogersburgh,63.85,22
+ORD1066,Pulses,Lake Karaland,317.32,6
+ORD1067,Sugar,New David,1569.29,11
+ORD1068,Oil,North Beverlyshire,1153.44,7
+ORD1069,Fruits,Garciaborough,1719.06,3
+ORD1070,Rice,Port Aaron,732.84,25
+ORD1071,Soap,West Stephen,1402.33,41
+ORD1072,Juice,North Craigside,1531.62,2
+ORD1073,Snacks,Lindaland,854.12,4
+ORD1074,Fruits,North Jillport,491.63,7
+ORD1075,Pulses,East Courtney,1805.68,33
+ORD1076,Tea,Port Gerald,697.93,2
+ORD1077,Juice,West James,885.94,11
+ORD1078,Juice,North Phillipton,218.56,32
+ORD1079,Sugar,Antoniotown,1033.06,12
+ORD1080,Vegetables,Port Williammouth,919.25,2
+ORD1081,Vegetables,North Lauraport,1229.6,5
+ORD1082,Vegetables,Lake Anitafort,1876.73,50
+ORD1083,Shampoo,Mooreview,948.5,2
+ORD1084,Fruits,West Mallory,1812.58,39
+ORD1085,Fruits,New Stephanie,1825.89,3
+ORD1086,Coffee,Benjaminland,96.06,38
+ORD1087,Biscuits,Port Veronica,788.26,1
+ORD1088,Ice Cream,East Kathrynport,462.01,23
+ORD1089,Eggs,Port Katherine,587.72,4
+ORD1090,Bread,West Stephaniemouth,1338.74,7
+ORD1091,Butter,Kimberlystad,1824.47,32
+ORD1092,Oil,Staciehaven,1861.44,1
+ORD1093,Vegetables,Ryanburgh,1468.06,6
+ORD1094,Rice,Port Andrea,1322.99,23
+ORD1095,Milk,South Dianemouth,1873.43,3
+ORD1096,Vegetables,Jonesstad,314.83,4
+ORD1097,Snacks,Josephmouth,1115.51,10
+ORD1098,Pulses,Nicoleberg,720.29,3
+ORD1099,Soap,New Daniel,170.14,21
+ORD1100,Juice,Lake Erin,277.42,3
+ORD1101,Coffee,North Bobbyburgh,1198.22,2
+ORD1102,Pulses,Byrdbury,1298.82,22
+ORD1103,Ice Cream,Lake Oliviamouth,1484.31,6
+ORD1104,Wheat Flour,East Katherine,1885.22,4
+ORD1105,Soap,North Tara,746.29,17
+ORD1106,Rice,Lake Christopher,1065.39,1
+ORD1107,Butter,Cainport,1954.93,1
+ORD1108,Snacks,Danielbury,648.02,23
+ORD1109,Salt,Jeffersonchester,1074.1,4
+ORD1110,Juice,Ericville,1611.5,5
+ORD1111,Shampoo,Port Erika,584.53,45
+ORD1112,Shampoo,Port Thomasside,848.57,4
+ORD1113,Biscuits,Garciashire,619.25,2
+ORD1114,Milk,Seanfurt,853.21,40
+ORD1115,Rice,Port Michaelbury,1797.02,2
+ORD1116,Butter,Aprilland,1637.43,5
+ORD1117,Milk,Wrighthaven,1283.57,34
+ORD1118,Tea,Kathrynton,124.21,3
+ORD1119,Snacks,South Megan,735.58,4
+ORD1120,Milk,Morenoville,609.62,21
+ORD1121,Ice Cream,Alejandraview,1453.48,6
+ORD1122,Oil,East Andrewmouth,707.74,7
+ORD1123,Tea,Port Derek,55.04,22
+ORD1124,Snacks,West David,1321.76,6
+ORD1125,Salt,Christensenborough,1123.61,32
+ORD1126,Butter,Lake Stevenstad,1677.96,1
+ORD1127,Sugar,Cindyfurt,547.47,49
+ORD1128,Milk,Welchmouth,966.49,6
+ORD1129,Eggs,Petersonstad,1999.35,22
+ORD1130,Tea,Lake Norman,472.67,2
+ORD1131,Milk,Johnberg,684.23,7
+ORD1132,Salt,Lake Johnchester,945.27,21
+ORD1133,Shampoo,Cameronside,1475.67,3
+ORD1134,Salt,New Holly,1256.33,5
+ORD1135,Tea,Lake Joel,1183.39,32
+ORD1136,Sugar,East Jennifer,1606.35,2
+ORD1137,Milk,Yolandaberg,1431.65,43
+ORD1138,Ice Cream,New Georgeland,487.51,7
+ORD1139,Ice Cream,Juliachester,1569.59,46
+ORD1140,Sugar,Janethaven,533.08,6
+ORD1141,Tea,Cartershire,400.41,29
+ORD1142,Tea,North Johnburgh,1979.85,3
+ORD1143,Shampoo,Port Johnport,782.25,25
+ORD1144,Vegetables,New Alexandraside,500.37,2
+ORD1145,Butter,Lake Jeremyfurt,1717.34,29
+ORD1146,Juice,West Kathryn,1363.11,6
+ORD1147,Shampoo,Jonathanmouth,509.71,2
+ORD1148,Rice,New Adamville,1893.07,23
+ORD1149,Ice Cream,Peterland,1239.18,6
+ORD1150,Eggs,Kristinafort,761.83,2
+ORD1151,Oil,Jamesfurt,1686.37,3
+ORD1152,Snacks,Garciaside,281.9,3
+ORD1153,Fruits,Kathymouth,1378,4
+ORD1154,Eggs,Lopezville,299.54,5
+ORD1155,Tea,Port Richardbury,161.98,4
+ORD1156,Juice,Selenaton,1978.18,5
+ORD1157,Fruits,Drewland,651.11,2
+ORD1158,Coffee,Ryanberg,169.39,3
+ORD1159,Bread,Gardnerfurt,124.41,44
+ORD1160,Milk,North Heather,1651.73,1
+ORD1161,Soap,Lake Andrealand,270.04,23
+ORD1162,Coffee,Robinfurt,1905.26,5
+ORD1163,Bread,New Aprilville,1729.79,50
+ORD1164,Ice Cream,South Peter,1715.43,5
+ORD1165,Eggs,West Paul,1131.07,23
+ORD1166,Coffee,South Lindafort,368.4,7
+ORD1167,Shampoo,Kaylaville,654.47,12
+ORD1168,Fruits,Joneshaven,328.32,1
+ORD1169,Oil,Chelseafurt,592.44,4
+ORD1170,Biscuits,Andersontown,1640.94,17
+ORD1171,Snacks,Andrewmouth,1168.37,5
+ORD1172,Rice,Martinezborough,281.34,21
+ORD1173,Oil,Millerfurt,356.9,4
+ORD1174,Fruits,West Joyce,1799.49,40
+ORD1175,Rice,New Charlesmouth,514.73,6
+ORD1176,Oil,East Jasonton,1144.81,47
+ORD1177,Soap,Markhaven,69.09,5
+ORD1178,Coffee,Carrieshire,322.97,1
+ORD1179,Bread,Maryfurt,1523.23,29
+ORD1180,Vegetables,New Josephside,169.79,1
+ORD1181,Vegetables,East Jeffreyville,849.68,35
+ORD1182,Soap,Perezbury,1842.21,3
+ORD1183,Butter,Port Danaborough,1938.23,23
+ORD1184,Tea,East Carmen,1542.04,4
+ORD1185,Soap,New Brittanyside,1477.93,1
+ORD1186,Soap,Wellsfurt,1190.8,19
+ORD1187,Vegetables,Hesschester,134.06,5
+ORD1188,Shampoo,New Alexis,778.56,33
+ORD1189,Biscuits,Parkerville,1974.99,2
+ORD1190,Biscuits,North Sophialand,534.76,6
+ORD1191,Butter,Lawrenceton,293.54,29
+ORD1192,Bread,Johnnyberg,1169.97,3
+ORD1193,Wheat Flour,Alexanderfort,957.51,3
+ORD1194,Salt,South Gerald,790.13,10
+ORD1195,Pulses,Charlesview,1139.17,2
+ORD1196,Vegetables,Matthewfort,1461.63,21
+ORD1197,Sugar,New Christopher,456.75,1
+ORD1198,Shampoo,Michellemouth,882.13,5
+ORD1199,Pulses,Shanefort,1613.22,22
+ORD1200,Vegetables,West Beverly,436.71,1
+ORD1201,Oil,Port Stephanie,1307.59,4
+ORD1202,Oil,Cannonville,1735.99,7
+ORD1203,Wheat Flour,West Stephanie,1945.89,23
+ORD1204,Juice,West Justin,1037.61,1
+ORD1205,Vegetables,Port Jackiestad,247.68,7
+ORD1206,Bread,Port Andreafurt,1136.67,33
+ORD1207,Biscuits,East Kelly,1017.93,6
+ORD1208,Butter,Gentryview,597.29,3
+ORD1209,Wheat Flour,New Adamton,1489.85,5
+ORD1210,Eggs,Ericchester,1277.83,2
+ORD1211,Milk,Jacksonberg,1262.69,11
+ORD1212,Fruits,Christopherland,1974.67,3
+ORD1213,Milk,New Melissaland,687.26,2
+ORD1214,Butter,South Williamstad,1875.37,14
+ORD1215,Salt,South Stephen,1470.19,6
+ORD1216,Snacks,Austinfurt,319.04,6
+ORD1217,Oil,West James,96.62,7
+ORD1218,Tea,Hickmanside,1209.19,1
+ORD1219,Salt,New April,818.81,5
+ORD1220,Vegetables,Port Stephaniemouth,367.47,12
+ORD1221,Coffee,New Shannonport,206.12,2
+ORD1222,Shampoo,South Danielfurt,1031.27,2
+ORD1223,Pulses,Amandaview,884.36,5
+ORD1224,Juice,Weberbury,807,1
+ORD1225,Sugar,Johnsonshire,1750.39,7
+ORD1226,Wheat Flour,Thomasberg,539.82,20
+ORD1227,Vegetables,Ericaport,652.65,6
+ORD1228,Soap,South Deannafurt,1328.47,7
+ORD1229,Fruits,Paulabury,1105.84,34
+ORD1230,Butter,East Barryview,676.18,1
+ORD1231,Snacks,East Vernon,1193.12,4
+ORD1232,Milk,Taylorton,104.63,32
+ORD1233,Sugar,Leeborough,1610.62,7
+ORD1234,Coffee,Lake Elizabeth,555.56,12
+ORD1235,Coffee,Andersonshire,1477.89,5
+ORD1236,Biscuits,Rachelshire,458.14,26
+ORD1237,Pulses,Thomasshire,1856.67,5
+ORD1238,Eggs,Port Jenniferside,1844.63,25
+ORD1239,Coffee,Millerberg,1145.07,7
+ORD1240,Bread,Taylorside,1687.79,2
+ORD1241,Biscuits,New Christinaview,1891.24,21
+ORD1242,Shampoo,Alvarezberg,52.51,3
+ORD1243,Shampoo,Port Scott,948.76,11
+ORD1244,Salt,Port Hannahfort,1856.23,2
+ORD1245,Eggs,Briannaberg,1338.85,23
+ORD1246,Bread,Josemouth,1685.4,2
+ORD1247,Pulses,New Alyssa,637.63,23
+ORD1248,Juice,New Shannon,1308.86,4
+ORD1249,Juice,Carrollton,1139.66,5
